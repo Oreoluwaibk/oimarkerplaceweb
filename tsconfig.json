@@ -20,7 +20,7 @@
     ],
     "paths": {
       "@/*": ["./*"],
-      "@oimarketplace/shared": ["../packages/shared/src/index.ts"]
+      "@oimarketplace/shared": ["./packages/shared/src/index.ts"]
     }
   },
   "include": [
